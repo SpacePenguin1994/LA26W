@@ -45,6 +45,11 @@ Lec 10-11
 : **行列式（Determinants）**
   :  \[[讲义](https://basics.sjtu.edu.cn/~yangqizhe/pdf/la2026w/slides/Lecture-Determinants-formal.pdf)\]
 
+Lec 12
+: **特征值和与特征向量（Eigenvalues and Eigenvectors）**
+  :  \[[讲义](https://basics.sjtu.edu.cn/~yangqizhe/pdf/la2026w/slides/Lecture-12.pdf)\]
+
+
 <!--
 Lec 0
 : **课程概览(Overview)**

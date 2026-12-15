@@ -49,3 +49,8 @@ HW 10
 HW 11
 :   **HW**{: .label .label-red }Released: [Homework #11-不留空版](https://basics.sjtu.edu.cn/~yangqizhe/pdf/la2026w/homework/LA-homework11-noblank.pdf) &nbsp; [Homework #11-留空版](https://basics.sjtu.edu.cn/~yangqizhe/pdf/la2026w/homework/LA-homework11-blank.pdf)
 :  **DUE**{: .label .label-yellow} Dec 14 24:00
+
+
+HW 12
+:   **HW**{: .label .label-red }Released: [Homework #12-不留空版](https://basics.sjtu.edu.cn/~yangqizhe/pdf/la2026w/homework/LA-homework12-noblank.pdf) &nbsp; [Homework #12-留空版](https://basics.sjtu.edu.cn/~yangqizhe/pdf/la2026w/homework/LA-homework12-blank.pdf)
+:  **DUE**{: .label .label-yellow} Dec 21 24:00
